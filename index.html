@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#274638" />
-    <meta name="description" content="Feinkost Cayan in Düsseldorf-Oberkassel: frisches Obst und Gemüse, Halal-Fleisch, türkische Feinkost und DHL Paketshop. Mo–Sa 08:00–20:00 Uhr." />
+    <meta name="theme-color" content="#f8f5ed" />
+    <meta name="description" content="Cayan Markt in Düsseldorf-Oberkassel: frisches Obst und Gemüse, türkische Feinkost, Halal-Fleisch und handgemachter Lahmacun. Wolt-Link folgt." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Feinkost Cayan | Frische & Feinkost in Oberkassel" />
-    <meta property="og:description" content="Türkische Lebensmittel, frische Produkte und persönliche Nachbarschaft in Düsseldorf-Oberkassel." />
-    <title>Feinkost Cayan | Türkischer Lebensmittelmarkt in Düsseldorf-Oberkassel</title>
+    <meta property="og:title" content="Cayan Markt | Frische, Feinkost & Lahmacun in Oberkassel" />
+    <meta property="og:description" content="Frisches Obst und Gemüse, türkische Feinkost und Lahmacun von Hand – bei Cayan in Düsseldorf-Oberkassel." />
+    <title>Cayan Markt | Frische, Feinkost & Lahmacun in Oberkassel</title>
     <link rel="stylesheet" href="/fonts/fonts.css" />
     <style>
       :root {
@@ -85,23 +85,15 @@
       }
       .menu-toggle svg { width: 21px; height: 21px; }
 
-      .hero { display: grid; min-height: 600px; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 54px; padding-block: 50px 66px; }
+      .hero { padding-block: 50px 66px; }
       .hero-copy { padding-block: 24px; }
       .hero .eyebrow { margin-bottom: 22px; }
       .hero h1 span { color: var(--cayan-green); }
-      .hero-copy > p:not(.eyebrow) { max-width: 465px; margin-bottom: 29px; color: var(--muted); font-size: 17px; line-height: 1.8; }
+      .hero-copy > p:not(.eyebrow) { margin-bottom: 29px; color: var(--muted); font-size: 17px; line-height: 1.8; }
       .hero-actions { display: flex; align-items: center; gap: 22px; }
       .text-link { display: inline-flex; align-items: center; gap: 9px; color: var(--green); font-size: 13px; font-weight: 700; }
       .text-link svg { width: 16px; height: 16px; transition: transform 180ms ease; }
       .text-link:hover svg { transform: translateX(4px); }
-      .hero-photo { position: relative; height: 500px; margin: 0; overflow: hidden; background: var(--green-pale); }
-      .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
-      .photo-caption {
-        position: absolute; right: 0; bottom: 0; left: 0; display: flex; align-items: center; justify-content: space-between;
-        gap: 16px; padding: 14px 19px; background: rgb(28 42 32 / 76%); color: #fff;
-        font-size: 11px; letter-spacing: .1em; text-transform: uppercase;
-      }
-      .photo-caption span:last-child { color: #f0c49f; }
       .qualities { border-block: 1px solid var(--line); background: #f2f2eb; }
       .qualities-inner { display: grid; grid-template-columns: repeat(4, 1fr); }
       .quality { display: flex; min-height: 94px; align-items: center; gap: 13px; padding: 18px 22px; color: var(--green-dark); font-size: 13px; font-weight: 600; }
@@ -149,10 +141,6 @@
       .hours-table .closed { color: var(--muted); }
       .detail-note { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
       .address-link { display: inline-block; color: var(--ink); font-size: 15px; font-weight: 600; line-height: 1.65; }
-      .phone-links { display: grid; gap: 3px; margin-top: 11px; }
-      .phone-links span { color: var(--muted); font-size: 11px; }
-      .phone-links a { width: fit-content; color: var(--muted); font-size: 11px; }
-      .phone-links a:hover { color: var(--green); }
       .map-card {
         position: relative; display: flex; aspect-ratio: 1.61; align-items: flex-end;
         overflow: hidden; background: #e7eadf;
@@ -187,8 +175,7 @@
       .js .reveal.is-visible { opacity: 1; transform: translateY(0); }
       @media (max-width: 960px) {
         .main-nav { gap: 19px; }
-        .hero { min-height: 0; grid-template-columns: .92fr 1.08fr; gap: 32px; padding-block: 42px 52px; }
-        .hero-photo { height: 440px; }
+        .hero { padding-block: 42px 52px; }
         .quality { padding-inline: 14px; }
         .intro-inner { gap: 42px; }
         .visit-layout { gap: 42px; }
@@ -205,9 +192,8 @@
         .main-nav.is-open { display: flex; }
         .main-nav a:not(.nav-visit) { padding: 12px 0; border-bottom: 1px solid var(--line); }
         .main-nav .nav-visit { margin-top: 14px; }
-        .hero { grid-template-columns: 1fr; gap: 24px; padding-block: 35px 42px; }
+        .hero { padding-block: 35px 42px; }
         .hero-copy { padding-block: 12px; }
-        .hero-photo { height: min(112vw, 470px); }
         .hero h1 { font-size: clamp(48px, 11vw, 68px); }
         .qualities-inner { grid-template-columns: 1fr 1fr; }
         .quality { min-height: 76px; padding: 12px 8px; font-size: 12px; }
@@ -250,14 +236,197 @@
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
       }
+
+      :root {
+        --paper: #f8f5ed;
+        --white: #fffdf8;
+        --ink: #202b23;
+        --muted: #687168;
+        --green: #35583e;
+        --green-dark: #1d3428;
+        --cayan-green: #00b42a;
+        --wolt-blue: #009de0;
+        --green-pale: #e9eee4;
+        --line: #dedfd4;
+        --page-width: 1240px;
+      }
+      html { scroll-padding-top: 82px; }
+      body { background: var(--paper); color: var(--ink); }
+      .wrap { width: min(var(--page-width), calc(100% - 72px)); }
+      .site-header { background: rgb(248 245 237 / 91%); }
+      .site-header.is-scrolled { background: rgb(248 245 237 / 97%); }
+      .header-inner { min-height: 74px; }
+      .brand-word { color: var(--cayan-green); font-size: 21px; letter-spacing: .025em; }
+      .main-nav { gap: 27px; }
+      .main-nav a:not(.nav-visit) { font-size: 12px; }
+      .nav-visit, .button {
+        min-height: 46px; border-color: var(--green-dark); border-radius: 999px;
+        background: var(--green-dark); font-size: 12px;
+      }
+      .nav-visit { min-height: 40px; }
+      .nav-visit:hover, .button:hover { border-color: var(--cayan-green); background: var(--cayan-green); }
+      .nav-visit.wolt-link, .button.wolt-link { border-color: var(--wolt-blue); background: var(--wolt-blue); }
+      .nav-visit.wolt-link:hover, .button.wolt-link:hover { border-color: #007fb8; background: #007fb8; }
+      .hero { padding-block: 66px 80px; }
+      .hero-copy { padding-block: 18px; }
+      h1 { max-width: 580px; margin-bottom: 20px; font-size: clamp(54px, 6.7vw, 86px); letter-spacing: -.055em; line-height: .99; }
+      h2 { letter-spacing: -.035em; }
+      .eyebrow { gap: 9px; font-size: 10px; letter-spacing: .15em; }
+      .eyebrow::before { width: 18px; }
+      .hero h1 { max-width: none; }
+      .hero h1 span { color: var(--cayan-green); }
+      .hero-copy > p:not(.eyebrow) { margin-bottom: 25px; font-size: 15px; line-height: 1.8; }
+      .hero-actions { flex-wrap: wrap; gap: 14px; }
+      .qualities { border-color: var(--line); background: transparent; }
+      .qualities-inner { grid-template-columns: repeat(4, 1fr); }
+      .quality { min-height: 76px; padding: 15px 19px; font-size: 12px; }
+      .quality svg { color: var(--cayan-green); }
+      .intro-band { background: #e9eee4; }
+      .intro-inner { padding-block: 70px; }
+      .intro-copy p { font-size: 14px; }
+      .specialties span { border-color: #cbd4c8; border-radius: 999px; }
+      .assortment { padding-block: 84px 98px; }
+      .section-heading { align-items: end; margin-bottom: 28px; }
+      .section-heading .section-intro { font-size: 14px; }
+      .product-grid { gap: 13px; }
+      .product-card { border-radius: 3px; aspect-ratio: 1.15; }
+      .product-card figcaption { padding: 12px 14px; font-size: 12px; }
+      .service-band { padding-bottom: 82px; }
+      .service-panel { border-radius: 3px; }
+      .service-panel .eyebrow { color: #f3b99e; }
+      .service-icon { color: #f3b99e; }
+      .visit-section { background: #f1eee5; }
+      .contact-band { background: #e9eee4; }
+      .contact-inner h2 { letter-spacing: -.035em; }
+      .site-footer { background: var(--green-dark); }
+      .footer-links a:hover { color: #f3b99e; }
+
+      .produce-section { padding-block: 88px 96px; }
+      .produce-heading { margin-bottom: 30px; }
+      .produce-heading h2 { max-width: none; }
+      .produce-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+      .produce-card { position: relative; min-width: 0; aspect-ratio: .94; margin: 0; overflow: hidden; background: var(--green-pale); }
+      .produce-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 450ms ease; }
+      .produce-card:hover img { transform: scale(1.035); }
+      .produce-card figcaption {
+        position: absolute; right: 0; bottom: 0; left: 0; padding: 13px 15px;
+        background: linear-gradient(transparent, rgb(18 31 22 / 72%)); color: #fff;
+        font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      }
+
+      .craft-section { padding-block: 82px 88px; background: var(--green-dark); color: var(--white); }
+      .craft-inner { display: grid; grid-template-columns: .78fr 1.22fr; align-items: center; gap: clamp(40px, 7vw, 96px); }
+      .craft-copy .eyebrow { color: #f3b99e; }
+      .craft-copy h2 { max-width: 440px; margin-bottom: 17px; color: var(--white); font-size: clamp(38px, 4.8vw, 58px); }
+      .craft-copy > p:not(.eyebrow) { max-width: 410px; margin-bottom: 23px; color: #d6dfd5; font-size: 14px; line-height: 1.8; }
+      .craft-copy .text-link { color: #ffd1a4; }
+      .craft-gallery { display: grid; grid-template-columns: 1.18fr .82fr; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 10px; height: 420px; }
+      .craft-photo { min-width: 0; min-height: 0; margin: 0; overflow: hidden; background: #33483a; }
+      .craft-photo:first-child { grid-row: span 3; }
+      .craft-photo img { width: 100%; height: 100%; object-fit: cover; }
+      .craft-photo:first-child img { object-position: 52% center; }
+      .craft-photo:not(:first-child) img { object-position: center; }
+      .online-section { padding-block: 74px; background: #f0c4a4; }
+      .online-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+      .online-inner .eyebrow { color: var(--green-dark); }
+      .online-inner h2 { max-width: 650px; margin-bottom: 8px; color: var(--green-dark); font-size: clamp(34px, 4vw, 48px); }
+      .online-inner p:not(.eyebrow) { margin: 0; color: #4a574b; font-size: 14px; }
+      .wolt-placeholder { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 9px; padding: 0 20px; border: 1px solid var(--wolt-blue); border-radius: 999px; background: var(--wolt-blue); color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap; }
+      .wolt-placeholder svg { width: 17px; height: 17px; }
+      .text-link.wolt-link { color: var(--wolt-blue); }
+      .craft-copy .text-link.wolt-link { color: #63d2f0; }
+      .service-band { padding-top: 78px; padding-bottom: 76px; }
+      .service-panel { grid-template-columns: 1fr 230px 1fr; align-items: center; gap: 30px; padding: 38px; }
+      .service-panel h2 { font-size: 32px; }
+      .service-panel p:not(.eyebrow) { max-width: 500px; line-height: 1.7; }
+      .dhl-visual { display: grid; min-height: 160px; place-items: center; overflow: hidden; border-radius: 3px; background: #ffcc00; }
+      .dhl-visual img { width: 100%; height: auto; }
+      .service-hours { display: flex; flex-direction: column; justify-content: center; padding-left: 32px; border-left: 1px solid rgb(255 255 255 / 22%); }
+      .service-hours h3 { margin-bottom: 10px; color: #fff; font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+      .service-hours .hours-table { max-width: 340px; color: #fff; }
+      .service-hours .hours-table th, .service-hours .hours-table td { border-color: rgb(255 255 255 / 22%); }
+      .service-hours .detail-note { max-width: 340px; color: #d9e1da; }
+      .visit-section { padding-block: 78px 88px; }
+      .visit-details { gap: 25px; }
+      .map-card { border-radius: 3px; }
+      .contact-band .button { background: var(--green-dark); }
+      .footer-inner { min-height: 72px; }
+
+      @media (max-width: 960px) {
+        .wrap { width: min(var(--page-width), calc(100% - 48px)); }
+        .hero { padding-block: 48px 60px; }
+        .main-nav { gap: 16px; }
+        .main-nav a:not(.nav-visit) { font-size: 11px; }
+        .produce-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .produce-card { aspect-ratio: 1.25; }
+        .craft-inner { grid-template-columns: .85fr 1.15fr; gap: 35px; }
+        .craft-gallery { height: 360px; }
+        .service-panel { grid-template-columns: 1fr 190px 1fr; gap: 20px; padding: 30px; }
+        .dhl-visual { min-height: 140px; }
+        .service-hours { padding-left: 20px; }
+      }
+      @media (max-width: 720px) {
+        .wrap { width: min(var(--page-width), calc(100% - 40px)); }
+        .header-inner { min-height: 68px; }
+        .brand { gap: 8px; }
+        .brand-mark { width: 47px; height: 36px; }
+        .brand-word { font-size: 18px; }
+        .main-nav { gap: 0; }
+        .main-nav a:not(.nav-visit) { font-size: 13px; }
+        .hero { padding-block: 39px 48px; }
+        h1 { max-width: 520px; font-size: clamp(54px, 12vw, 76px); }
+        .qualities-inner { grid-template-columns: 1fr 1fr; }
+        .quality { min-height: 67px; padding: 11px 9px; font-size: 11px; }
+        .quality + .quality { border-left: 0; }
+        .quality:nth-child(even) { border-left: 1px solid var(--line); }
+        .quality:nth-child(n+3) { border-top: 1px solid var(--line); }
+        .intro-inner { grid-template-columns: 1fr; gap: 20px; padding-block: 54px; }
+        .assortment { padding-block: 58px 66px; }
+        .section-heading { display: block; }
+        .section-heading .section-intro { margin-top: 12px; }
+        .produce-section { padding-block: 60px 66px; }
+        .produce-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .produce-card { aspect-ratio: .96; }
+        .craft-section { padding-block: 60px; }
+        .craft-inner { grid-template-columns: 1fr; gap: 28px; }
+        .craft-copy h2 { max-width: 540px; }
+        .craft-gallery { height: min(105vw, 440px); }
+        .online-section { padding-block: 48px; }
+        .online-inner { align-items: flex-start; flex-direction: column; gap: 21px; }
+        .service-band { padding-block: 56px; }
+        .service-panel { grid-template-columns: 1fr; gap: 23px; padding: 27px 22px; }
+        .dhl-visual { min-height: 145px; }
+        .service-hours { padding: 20px 0 0; border-top: 1px solid rgb(255 255 255 / 22%); border-left: 0; }
+        .service-hours .hours-table { max-width: 100%; }
+        .visit-section { padding-block: 58px 64px; }
+        .visit-layout { grid-template-columns: 1fr; gap: 30px; }
+        .visit-details { grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 26px; }
+        .contact-inner { align-items: flex-start; flex-direction: column; gap: 17px; padding-block: 32px; }
+        .contact-inner h2 { font-size: 29px; }
+        .contact-visit { justify-items: start; }
+        .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; gap: 8px; padding-block: 18px; }
+      }
+      @media (max-width: 430px) {
+        .wrap { width: calc(100% - 32px); }
+        .header-inner { gap: 8px; }
+        .brand-mark { width: 42px; height: 32px; }
+        .brand-word { font-size: clamp(15px, 4.9vw, 18px); }
+        .hero { padding-top: 30px; }
+        h1 { font-size: clamp(47px, 13vw, 58px); }
+        .hero-actions { align-items: flex-start; flex-direction: column; gap: 12px; }
+        .craft-gallery { grid-template-columns: 1fr 1fr; height: 300px; }
+        .visit-details { grid-template-columns: 1fr; }
+        .service-panel h2 { font-size: 28px; }
+        .wolt-placeholder { white-space: normal; }
+      }
     </style>
     <script>document.documentElement.classList.add("js");</script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "GroceryStore",
-        "name": "Feinkost Cayan",
-        "description": "Türkischer Lebensmittel- und Feinkostmarkt in Düsseldorf-Oberkassel mit frischen Lebensmitteln und Halal-Fleisch.",
+        "name": "Cayan Markt",
+        "description": "Türkischer Lebensmittelmarkt mit frischem Obst und Gemüse, Feinkost und handgemachtem Lahmacun in Düsseldorf-Oberkassel.",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Belsenstraße 16",
@@ -265,7 +434,6 @@
           "addressLocality": "Düsseldorf",
           "addressCountry": "DE"
         },
-        "telephone": ["+49 211 41661520", "+49 211 574460"],
         "openingHours": "Mo-Sa 08:00-20:00"
       }
     </script>
@@ -273,8 +441,8 @@
   <body>
     <header class="site-header" id="top">
       <div class="header-inner wrap">
-        <a class="brand" href="#top" aria-label="Feinkost Cayan, Startseite">
-          <img class="brand-mark" src="images/cayan-logo.jpg" alt="" />
+        <a class="brand" href="#top" aria-label="Cayan Markt, Startseite">
+          <img class="brand-mark" src="images/logo-header.png" alt="" />
           <span class="brand-name"><span class="brand-word">FEINKOST CAYAN</span></span>
         </a>
         <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
@@ -282,11 +450,11 @@
         </button>
         <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
           <a href="#sortiment">Sortiment</a>
+          <a href="#handwerk">Pizzeria/Lahmacun</a>
           <a href="#dhl">DHL Paketshop</a>
-          <a href="#besuch">Öffnungszeiten &amp; Anfahrt</a>
-          <a class="nav-visit" href="#besuch">
+          <a class="nav-visit wolt-link" href="#bestellen">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-            Vorbeikommen
+            Wolt-Link folgt
           </a>
         </nav>
       </div>
@@ -295,90 +463,164 @@
     <main>
       <section class="hero wrap" aria-labelledby="hero-title">
         <div class="hero-copy reveal">
-          <p class="eyebrow">Türkischer Lebensmittelmarkt · Düsseldorf-Oberkassel</p>
-          <h1 id="hero-title">Original türkische<br /><span>Spezialitäten.</span></h1>
-          <p>Entdecken Sie Baklava, frisch zubereitete Dips und Feinkost, dazu Halal-Fleisch sowie saisonales Obst und Gemüse – mitten in Oberkassel.</p>
+          <p class="eyebrow">Seit über 20 Jahren in Düsseldorf-Oberkassel</p>
+          <h1 id="hero-title">Frisch einkaufen. <span>Gut essen.</span></h1>
+          <p>Obst und Gemüse in Farbe, türkische Lieblingssachen, Lahmacun und Pizza von Hand. Alles für den guten Geschmack – direkt bei uns in Oberkassel.</p>
           <div class="hero-actions">
-            <a class="button" href="#besuch">Besuch planen</a>
+            <a class="button wolt-link" href="#bestellen">Wolt-Link folgt</a>
+            <a class="text-link" href="#sortiment">Frische entdecken<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
           </div>
         </div>
-        <figure class="hero-photo reveal">
-          <img src="images/baklava.jpg" alt="Baklava aus der Feinkostauswahl bei Cayan" fetchpriority="high" />
-          <figcaption class="photo-caption"><span>Türkische Spezialitäten</span><span>Oberkassel</span></figcaption>
-        </figure>
       </section>
 
-      <section class="qualities" aria-label="Das erwartet Sie bei Feinkost Cayan">
+      <section class="qualities" aria-label="Cayan auf einen Blick">
         <div class="qualities-inner wrap">
           <div class="quality"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-4.4 7-11a4 4 0 0 0-7-2.6A4 4 0 0 0 5 10c0 6.6 7 11 7 11Z"/><path d="M9 12h6m-3-3v6"/></svg>Frisches Obst &amp; Gemüse</div>
-          <div class="quality"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s8-4 8-11V5l-8-3-8 3v5c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>Halal-Fleisch &amp; Metzgerei</div>
-          <div class="quality"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m0-18c-4 0-6 2.4-6 5.2 0 2.5 2 4.3 6 4.3m0-9.5c4 0 6 2.4 6 5.2 0 2.5-2 4.3-6 4.3"/><path d="M5 21h14"/></svg>Täglich frische Feinkost</div>
-          <div class="quality"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v11H3z"/><path d="M14 11h4l3 3v4h-7"/><circle cx="7.5" cy="19" r="2"/><circle cx="17.5" cy="19" r="2"/></svg>DHL Paketshop vor Ort</div>
+          <div class="quality"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s8-4 8-11V5l-8-3-8 3v5c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>Halal-Fleisch</div>
+          <div class="quality"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m0-18c-4 0-6 2.4-6 5.2 0 2.5 2 4.3 6 4.3m0-9.5c4 0 6 2.4 6 5.2 0 2.5-2 4.3-6 4.3"/><path d="M5 21h14"/></svg>Feinkost &amp; Antipasti</div>
+          <div class="quality"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v11H3z"/><path d="M14 11h4l3 3v4h-7"/><circle cx="7.5" cy="19" r="2"/><circle cx="17.5" cy="19" r="2"/></svg>DHL Paketshop</div>
         </div>
       </section>
 
-      <section class="intro-band" aria-labelledby="intro-title">
-        <div class="intro-inner wrap reveal">
-          <div><p class="eyebrow">Willkommen bei Cayan</p><h2 id="intro-title">Türkischer Genuss, mitten in Oberkassel.</h2></div>
-          <div class="intro-copy">
-            <p>Von frisch zubereitetem Frischkäse, würzigen Dips und Antipasti bis zu Baklava sowie Schafs- und Ziegenkäse: Bei Cayan finden Sie türkische Spezialitäten für den gedeckten Tisch und den Alltag.</p>
-            <div class="specialties" aria-label="Spezialitäten"><span>Frischkäse</span><span>Antipasti &amp; Dips</span><span>Schafs- &amp; Ziegenkäse</span><span>Backwaren</span></div>
+      <section class="produce-section wrap" id="sortiment" aria-labelledby="produce-title">
+        <div class="section-heading produce-heading reveal">
+          <div><p class="eyebrow">Auswahl mit Charakter</p><h2 id="produce-title">So bunt wie die Küche, die daraus entsteht.</h2></div>
+        </div>
+        <div class="produce-grid" aria-label="Einblicke in das Sortiment">
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6069.jpeg" alt="Leuchtend orange Mandarinen und Clementinen in der Auslage" loading="lazy" />
+            <figcaption>Zitrus</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6066.jpeg" alt="Frische Petersilie und Dill in der Kräuterauslage" loading="lazy" />
+            <figcaption>Kräuter</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6028.jpeg" alt="Rote und grüne Äpfel aus der Obstauswahl" loading="lazy" />
+            <figcaption>Äpfel</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6027.jpeg" alt="Rote und grüne Peperoni in der Gemüseauslage" loading="lazy" />
+            <figcaption>Peperoni</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6025.jpeg" alt="Orangen und Birnen in der Obstauslage" loading="lazy" />
+            <figcaption>Obst</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6032.jpeg" alt="Zwiebeln und Knoblauch in der Gemüseauslage" loading="lazy" />
+            <figcaption>Zwiebeln &amp; Knoblauch</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6033.jpeg" alt="Braune und weiße Eier in der Auslage" loading="lazy" />
+            <figcaption>Eier</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6038.jpeg" alt="Oliven und eingelegte Spezialitäten in der Feinkosttheke" loading="lazy" />
+            <figcaption>Oliven &amp; Antipasti</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6042.jpeg" alt="Verschiedene Dips und Aufstriche in der Feinkosttheke" loading="lazy" />
+            <figcaption>Dips &amp; Aufstriche</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6043.jpeg" alt="Salate und Aufstriche in der Feinkosttheke" loading="lazy" />
+            <figcaption>Feinkost</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6044.jpeg" alt="Fleischauswahl in der Kühltheke" loading="lazy" />
+            <figcaption>Halal-Fleisch</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6051.jpeg" alt="Ayran-Becher im Kühlregal" loading="lazy" />
+            <figcaption>Ayran</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6054.jpeg" alt="Verschiedene Limonaden in Glasflaschen" loading="lazy" />
+            <figcaption>Getränke</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6056.jpeg" alt="Verpackte Trockenfrüchte in der Auslage" loading="lazy" />
+            <figcaption>Trockenfrüchte</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/IMG_6034.jpeg" alt="Muskatnuss in Gewürzgläsern" loading="lazy" />
+            <figcaption>Gewürze</figcaption>
+          </figure>
+          <figure class="produce-card reveal">
+            <img src="images/galerie/baklava.jpg" alt="Baklava in der Auslage" loading="lazy" />
+            <figcaption>Baklava</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="craft-section" id="handwerk" aria-labelledby="craft-title">
+        <div class="craft-inner wrap">
+          <div class="craft-copy reveal">
+            <p class="eyebrow">Pizzeria &amp; Lahmacun</p>
+            <h2 id="craft-title">Lahmacun, Gözleme und Pizza.<br />Von Hand gemacht.</h2>
+            <p>Teig ausrollen, würzen, belegen und im Ofen backen – jeder Schritt entsteht direkt bei uns. Handwerk, das man sehen und schmecken kann.</p>
+            <a class="text-link wolt-link" href="#bestellen">Bald auch auf Wolt<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+          </div>
+          <div class="craft-gallery" aria-label="Handwerk bei der Zubereitung von Lahmacun">
+            <figure class="craft-photo reveal">
+              <img src="images/b%C3%A4cker.jpeg" alt="Unser Bäcker arbeitet am Ofen und bereitet Lahmacun zu" loading="lazy" />
+            </figure>
+            <figure class="craft-photo reveal">
+              <img src="images/galerie/IMG_6005.jpeg" alt="Ausgerollter Teig und Nudelholz auf der Arbeitsfläche" loading="lazy" />
+            </figure>
+            <figure class="craft-photo reveal">
+              <img src="images/IMG_5996.jpeg" alt="Lahmacun-Teig wird von Hand mit der Füllung belegt" loading="lazy" />
+            </figure>
+            <figure class="craft-photo reveal">
+              <img src="images/IMG_6001.jpeg" alt="Frisch belegter Lahmacun kommt in den Ofen" loading="lazy" />
+            </figure>
           </div>
         </div>
       </section>
 
-      <section class="assortment wrap" id="sortiment" aria-labelledby="assortment-title">
-        <div class="section-heading reveal">
-          <div><p class="eyebrow">Einblicke bei Cayan</p><h2 id="assortment-title">Türkische Spezialitäten.</h2></div>
-          <p class="section-intro">Frische Auswahl und original türkische Spezialitäten – direkt aus unserem Markt.</p>
-        </div>
-        <div class="product-grid">
-          <figure class="product-card reveal">
-            <img src="images/obst.jpg" alt="Frische Zitrusfrüchte und weiteres Obst in der Marktauslage" loading="lazy" />
-            <figcaption>Frisches Obst</figcaption>
-          </figure>
-          <figure class="product-card reveal">
-            <img src="images/gem%C3%BCse.jpg" alt="Auswahl an frischem Gemüse in der Marktauslage" loading="lazy" />
-            <figcaption>Saisonales Gemüse</figcaption>
-          </figure>
-          <figure class="product-card reveal">
-            <img src="images/fleisch.jpg" alt="Frische Fleischstücke in der Metzgerei-Auslage" loading="lazy" />
-            <figcaption>Halal-Fleisch aus der Metzgerei</figcaption>
-          </figure>
-          <figure class="product-card reveal">
-            <img src="images/dips.jpg" alt="Auswahl an frisch zubereiteten Dips und Feinkostsalaten" loading="lazy" />
-            <figcaption>Frisch zubereitete Dips</figcaption>
-          </figure>
-          <figure class="product-card reveal">
-            <img src="images/dips2.jpg" alt="Frischkäse und würzige Feinkost in der Theke" loading="lazy" />
-            <figcaption>Frischkäse und Antipasti</figcaption>
-          </figure>
-          <figure class="product-card reveal">
-            <img src="images/baklava.jpg" alt="Türkisches Baklava als süße Spezialität" loading="lazy" />
-            <figcaption>Türkisches Baklava</figcaption>
-          </figure>
+      <section class="online-section" id="bestellen" aria-labelledby="online-title">
+        <div class="online-inner wrap reveal">
+          <div>
+            <p class="eyebrow">Bald online bestellen</p>
+            <h2 id="online-title">Cayan kommt zu dir.</h2>
+            <p>Unser Wolt-Bestelllink folgt in Kürze. Schau bald wieder vorbei.</p>
+          </div>
+          <span class="wolt-placeholder" aria-label="Wolt-Bestelllink folgt">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            Wolt-Link folgt
+          </span>
         </div>
       </section>
 
       <section class="service-band wrap" id="dhl" aria-labelledby="dhl-title">
         <div class="service-panel reveal">
           <div>
-            <p class="eyebrow">Praktisch im Viertel</p>
-            <h2 id="dhl-title">DHL Paketshop vor Ort.</h2>
-            <p>Erledigen Sie Ihren Einkauf und nutzen Sie zugleich den DHL Paketshop mit integrierter Packstation direkt bei Feinkost Cayan.</p>
+            <p class="eyebrow">Gut zu wissen</p>
+            <h2 id="dhl-title">DHL Paketshop bei Cayan.</h2>
+            <p>Paket abgeben oder abholen – direkt bei uns im Markt. Bitte beachte: Der DHL Paketshop hat andere Öffnungszeiten als der Laden.</p>
           </div>
-          <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Z"/><path d="m3.5 7.8 8.5 4.4 8.5-4.4M12 12.2V21M7.5 5.2l9 4.6"/></svg></span>
+          <div class="dhl-visual">
+            <img src="images/dhl_logo.png" alt="DHL" loading="lazy" />
+          </div>
+          <div class="service-hours">
+            <h3>DHL Paketshop</h3>
+            <table class="hours-table"><tbody>
+              <tr><th scope="row">Montag – Samstag</th><td>09:00 – 18:00</td></tr>
+            </tbody></table>
+            <p class="detail-note">Der Lebensmittelmarkt ist länger geöffnet.</p>
+          </div>
         </div>
       </section>
 
       <section class="visit-section" id="besuch" aria-labelledby="visit-title">
         <div class="visit-layout wrap">
           <div class="reveal">
-            <p class="eyebrow">Gut zu wissen</p><h2 id="visit-title">Schauen Sie vorbei.</h2>
-            <p class="section-intro visit-intro">Wir freuen uns auf Ihren Besuch in Düsseldorf-Oberkassel.</p>
+            <p class="eyebrow">Mitten in Oberkassel</p><h2 id="visit-title">Komm vorbei.</h2>
+            <p class="section-intro visit-intro">Wir freuen uns auf deinen Besuch im Cayan Markt.</p>
             <div class="visit-details">
               <div class="detail-block">
-                <h3>Öffnungszeiten</h3>
+                <h3>Öffnungszeiten Markt</h3>
                 <table class="hours-table"><tbody>
                   <tr><th scope="row">Montag – Samstag</th><td>08:00 – 20:00</td></tr>
                   <tr><th scope="row">Sonntag</th><td class="closed">Geschlossen</td></tr>
@@ -387,18 +629,13 @@
               <div class="detail-block">
                 <h3>Adresse</h3>
                 <a class="address-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Belsenstra%C3%9Fe%2016%2C%2040545%20D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer">Belsenstraße 16<br />40545 Düsseldorf-Oberkassel</a>
-                <div class="phone-links">
-                  <span>Telefon für Rückfragen</span>
-                  <a href="tel:+4921141661520">+49 211 41661520</a>
-                  <a href="tel:+49211574460">+49 211 574460</a>
-                </div>
               </div>
             </div>
           </div>
-          <div class="map-card reveal" role="group" aria-label="Standort Feinkost Cayan in Düsseldorf-Oberkassel">
-            <img src="images/map-cayan.jpg" alt="Karte mit der markierten Lage von Feinkost Cayan bei Belsenplatz" loading="lazy" />
+          <div class="map-card reveal" role="group" aria-label="Standort Cayan Markt in Düsseldorf-Oberkassel">
+            <img src="images/old/map-cayan.jpg" alt="Karte mit der markierten Lage von Feinkost Cayan bei Belsenplatz" loading="lazy" />
             <div class="map-info">
-              <strong>Feinkost Cayan</strong>
+              <strong>Cayan Markt</strong>
               <p>Belsenstraße 16 · 40545 Düsseldorf</p>
               <a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Belsenstra%C3%9Fe%2016%2C%2040545%20D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer">Route in Google Maps öffnen<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
             </div>
@@ -408,10 +645,10 @@
 
       <section class="contact-band" aria-labelledby="contact-title">
         <div class="contact-inner wrap reveal">
-          <div><p class="eyebrow">Mitten in Oberkassel</p><h2 id="contact-title">Wir freuen uns auf Ihren Besuch.</h2></div>
+          <div><p class="eyebrow">Dein Markt ums Eck</p><h2 id="contact-title">Bis gleich bei Cayan.</h2></div>
           <div class="contact-visit">
             <p>Belsenstraße 16 · 40545 Düsseldorf</p>
-            <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Belsenstra%C3%9Fe%2016%2C%2040545%20D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer">Wegbeschreibung öffnen</a>
+            <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Belsenstra%C3%9Fe%2016%2C%2040545%20D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer">Route öffnen</a>
           </div>
         </div>
       </section>
@@ -419,7 +656,7 @@
 
     <footer class="site-footer">
       <div class="footer-inner wrap">
-        <p>© <span id="year">2026</span> Feinkost Cayan · Düsseldorf-Oberkassel</p>
+        <p>© <span id="year">2026</span> Cayan Markt · Düsseldorf-Oberkassel</p>
         <p>Belsenstraße 16 · 40545 Düsseldorf</p>
         <nav class="footer-links" aria-label="Rechtliches">
           <a href="/impressum/">Impressum</a>
